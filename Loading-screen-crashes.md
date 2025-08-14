@@ -2,7 +2,7 @@
 
 # My galaxy crashes while loading
 
-## Common causes:
+## Common causes
 
 If you have a launch star in your level, make sure that you have a path with it, and that the launch star is connected to a valid Path ID
 
