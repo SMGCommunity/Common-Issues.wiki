@@ -1,2 +1,1 @@
 [Loading screen crashes](https://github.com/SMGCommunity/Common-Issues/wiki/Loading-screen-crashes)
-* [My galaxy crashes upon loading](https://github.com/SMGCommunity/Common-Issues/wiki/My-galaxy-crashes-upon-loading)
