@@ -1,6 +1,6 @@
 *Crashes that happen during a loading screen.*
 
-# My galaxy crashes while loading
+Galaxy crashes while loading
 
 ## Common causes
 
