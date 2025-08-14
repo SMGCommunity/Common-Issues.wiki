@@ -1,1 +1,0 @@
-[Loading screen crashes](https://github.com/SMGCommunity/Common-Issues/wiki/Loading-screen-crashes)
