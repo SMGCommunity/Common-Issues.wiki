@@ -1,2 +1,2 @@
-[Galaxy Level Engine](https://github.com/SMGCommunity/Common-Issues/wiki/Galaxy-Level-Engine)
-* [My galaxy crashes upon loading (GLE)](https://github.com/SMGCommunity/Common-Issues/wiki/My-galaxy-crashes-upon-loading-(GLE))
+[Loading screen crashes](https://github.com/SMGCommunity/Common-Issues/wiki/Loading-screen-crashes)
+* [My galaxy crashes upon loading](https://github.com/SMGCommunity/Common-Issues/wiki/My-galaxy-crashes-upon-loading)
